@@ -25,8 +25,8 @@
 <h3 align="center">GitHub Stats</h3>
 
 <div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/Arsya-22/Arsya-22/stats-output/stats.svg?v=2" height="165" alt="stats graph" />
-  <img src="https://raw.githubusercontent.com/Arsya-22/Arsya-22/languages-output/languages.svg?v=2" height="165" alt="languages graph" />
+  <img src="https://github.com/Arsya-22/Arsya-22/raw/refs/heads/stats-output/stats.svg" height="165" alt="stats graph" />
+  <img src="https://github.com/Arsya-22/Arsya-22/raw/refs/heads/languages-output/languages.svg" height="165" alt="languages graph" />
 </div>
 
 <br />
@@ -38,21 +38,21 @@
 <br />
 
 <div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/Arsya-22/Arsya-22/trophy-output/trophy.svg?v=2" alt="trophy graph" />
+  <img src="https://github.com/Arsya-22/Arsya-22/raw/refs/heads/trophy-output/trophy.svg" alt="trophy graph" />
 </div>
 
 <br />
 
 <div align="center">
   <picture data-importer="pacman">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arsya-22/Arsya-22/pacman-output/pacman-contribution-graph-dark.svg?game=pacman&v=2">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arsya-22/Arsya-22/pacman-output/pacman-contribution-graph.svg?game=pacman&v=2">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Arsya-22/Arsya-22/pacman-output/pacman-contribution-graph.svg?game=pacman&v=2">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Arsya-22/Arsya-22/raw/refs/heads/pacman-output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/Arsya-22/Arsya-22/raw/refs/heads/pacman-output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://github.com/Arsya-22/Arsya-22/raw/refs/heads/pacman-output/pacman-contribution-graph.svg">
   </picture>
 </div>
 
 <br />
 
 <div align="center">
-  <img data-importer="snake" src="https://raw.githubusercontent.com/Arsya-22/Arsya-22/snake-output/snake.svg?v=2" alt="Snake animation" />
+  <img data-importer="snake" src="https://github.com/Arsya-22/Arsya-22/raw/refs/heads/snake-output/snake.svg" alt="Snake animation" />
 </div>
