@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,laravel,tailwind,github,git,vscode,java,nodejs,photoshop,figma&theme=dark" alt="My Skills" />
+    <img src="https://skillicons.dev/icons?i=html,css,javascript,laravel,tailwind,github,git,vscode,java,nodejs,photoshop&theme=dark" alt="My Skills" />
   </a>
 </p>
 
