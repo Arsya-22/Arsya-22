@@ -26,7 +26,7 @@
 
 <div data-importer="stats" align="center">
   <img src="https://github.com/Arsya-22/Arsya-22/raw/refs/heads/stats-output/stats.svg" height="165" alt="stats graph" />
-  <img src="https://github.com/Arsya-22/Arsya-22/raw/refs/heads/languages-output/languages.svg" height="165" alt="languages graph" />
+  <!-- <img src="https://github.com/Arsya-22/Arsya-22/raw/refs/heads/languages-output/languages.svg" height="165" alt="languages graph" /> -->
 </div>
 
 <br />
